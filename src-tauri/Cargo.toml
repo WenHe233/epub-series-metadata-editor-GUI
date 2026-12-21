@@ -3,7 +3,7 @@ name = "epub-series-metadata-editor"
 version = "2.0.0"
 description = "EPUB Series Metadata Editor"
 edition = "2021"
-license = "MIT"
+license-file = "../LICENSE"
 rust-version = "1.85"
 
 [features]

@@ -4,7 +4,7 @@
   "private": true,
   "type": "module",
   "description": "A lightweight EPUB series metadata editor",
-  "license": "MIT",
+  "license": "SEE LICENSE IN LICENSE",
   "scripts": {
     "dev": "tauri dev",
     "dev:web": "vite --host 127.0.0.1",
